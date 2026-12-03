@@ -80,6 +80,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {SITE.name}. Dibuat dengan ❤️ untuk Indonesia yang lebih aman.
           </p>
           <div className="flex gap-4 text-xs text-gray-400">
+            <Link href="/privasi" className="hover:text-white transition-colors">Kebijakan Privasi</Link>
             <span>Bukan pengganti laporan resmi ke OJK atau Polri</span>
           </div>
         </div>

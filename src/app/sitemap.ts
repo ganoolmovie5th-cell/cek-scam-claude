@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/database`, priority: 0.9, changeFrequency: "daily" as const },
     { url: `${base}/lapor`, priority: 0.8, changeFrequency: "monthly" as const },
     { url: `${base}/edukasi`, priority: 0.8, changeFrequency: "weekly" as const },
+    { url: `${base}/privasi`, priority: 0.3, changeFrequency: "yearly" as const },
   ];
 
   const articlePages = EDUCATION_ARTICLES.map((article) => ({
