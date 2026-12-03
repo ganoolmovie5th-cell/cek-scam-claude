@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description:
       "Data yang kami kumpulkan saat kamu cek URL atau lapor penipuan, serta cookie analitik yang dipakai.",
     url: `${SITE.url}/privasi`,
+    images: ["/opengraph-image"],
   },
 };
 

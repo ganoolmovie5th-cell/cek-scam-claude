@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "Pelajari modus penipuan terbaru, cara melindungi diri, dan tips aman berinternet dari para ahli keamanan digital Indonesia.",
     url: `${SITE.url}/edukasi`,
+    images: ["/opengraph-image"],
   },
 };
 
