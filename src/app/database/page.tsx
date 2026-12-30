@@ -54,7 +54,7 @@ export default function DatabasePage() {
           </p>
 
           {/* Stats Row */}
-          <div className="flex justify-center gap-6 mt-8">
+          <div className="flex flex-wrap justify-center gap-3 sm:gap-6 mt-8">
             <div className="bg-white/10 backdrop-blur-sm rounded-xl px-5 py-3 text-center">
               <div className="text-2xl font-black text-red-400">{dangerCount}</div>
               <div className="text-xs text-gray-300">Berbahaya</div>
