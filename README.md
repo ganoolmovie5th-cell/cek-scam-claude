@@ -63,7 +63,10 @@ MIT
 ## QA
 
 ```bash
+npm test
 ./node_modules/.bin/tsc --noEmit
 npm run lint
 npm run build
 ```
+
+Tes (vitest): heuristik risiko URL di `src/lib/risk.ts` (host diambil tanpa query, fragment, port, userinfo) dan id Base64URL VirusTotal.
